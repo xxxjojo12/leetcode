@@ -24,6 +24,7 @@ Daily LeetCode practice for coding interviews (Python)
 |  |
 | ------- |
 | [0015-3sum](https://github.com/xxxjojo12/leetcode/tree/master/0015-3sum) |
+| [0118-pascals-triangle](https://github.com/xxxjojo12/leetcode/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/xxxjojo12/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/xxxjojo12/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/xxxjojo12/leetcode/tree/master/0169-majority-element) |
@@ -69,6 +70,7 @@ Daily LeetCode practice for coding interviews (Python)
 ## Dynamic Programming
 |  |
 | ------- |
+| [0118-pascals-triangle](https://github.com/xxxjojo12/leetcode/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/xxxjojo12/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Queue
 |  |
