@@ -17,6 +17,7 @@ Daily LeetCode practice for coding interviews (Python)
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/xxxjojo12/leetcode/tree/master/0013-roman-to-integer) |
+| [0014-longest-common-prefix](https://github.com/xxxjojo12/leetcode/tree/master/0014-longest-common-prefix) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/xxxjojo12/leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/xxxjojo12/leetcode/tree/master/0020-valid-parentheses) |
 | [0344-reverse-string](https://github.com/xxxjojo12/leetcode/tree/master/0344-reverse-string) |
@@ -24,6 +25,7 @@ Daily LeetCode practice for coding interviews (Python)
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/xxxjojo12/leetcode/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/xxxjojo12/leetcode/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/xxxjojo12/leetcode/tree/master/0027-remove-element) |
 | [0118-pascals-triangle](https://github.com/xxxjojo12/leetcode/tree/master/0118-pascals-triangle) |
@@ -122,4 +124,8 @@ Daily LeetCode practice for coding interviews (Python)
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/xxxjojo12/leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/xxxjojo12/leetcode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
