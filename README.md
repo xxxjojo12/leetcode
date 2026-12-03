@@ -7,6 +7,7 @@ Daily LeetCode practice for coding interviews (Python)
 |  |
 | ------- |
 | [0015-3sum](https://github.com/xxxjojo12/leetcode/tree/master/0015-3sum) |
+| [0027-remove-element](https://github.com/xxxjojo12/leetcode/tree/master/0027-remove-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/xxxjojo12/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/xxxjojo12/leetcode/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/xxxjojo12/leetcode/tree/master/0283-move-zeroes) |
@@ -24,6 +25,7 @@ Daily LeetCode practice for coding interviews (Python)
 |  |
 | ------- |
 | [0015-3sum](https://github.com/xxxjojo12/leetcode/tree/master/0015-3sum) |
+| [0027-remove-element](https://github.com/xxxjojo12/leetcode/tree/master/0027-remove-element) |
 | [0118-pascals-triangle](https://github.com/xxxjojo12/leetcode/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/xxxjojo12/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/xxxjojo12/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
